@@ -716,8 +716,7 @@ function copyShareById(id) {
     dishes ? `✨ 招牌：${dishes}` : "",
     r.release_slot ? `⏰ 搶位：${r.release_slot}` : "",
     r.booking_url ? `🔗 訂位／資訊：${r.booking_url}` : ""
-  ].filter(Boolean).join("
-");
+  ].filter(Boolean).join("\n");
   navigator.clipboard.writeText(lines).then(() => showToast(`已複製「${r.name.split("（")[0]}」分享資訊！`)).catch(() => {
     prompt("複製餐廳資訊：", lines);
   });

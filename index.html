@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2026 台灣 &amp; 日本頂級餐廳・米其林・Tabelog 4.0+ 全指南</title>
+<style>
+  :root {
+    --bg: #0f131b;
+    --card: #171d29;
+    --border: rgba(255,255,255,0.12);
+    --ink: #f4f5f8;
+    --muted: #b4bfd1;
+    --gold: #e6c37a;
+    --tw-accent: #c89643;
+    --jp-accent: #4c82d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, sans-serif;
+    background: radial-gradient(circle at 20% 10%, #241e18 0%, var(--bg) 45%, #111c33 100%);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+  }
+  .wrap {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 56px 20px 64px;
+    flex: 1;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    border: 1px solid rgba(230, 195, 122, 0.4);
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(28px, 4.8vw, 44px);
+    line-height: 1.2;
+  }
+  .lead {
+    margin: 0 0 38px;
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 720px;
+    line-height: 1.7;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+  }
+  .guide-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.28);
+  }
+  .guide-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.42);
+  }
+  .flag-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pill {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+  .pill-tw { background: rgba(200,150,67,0.18); color: #f1cf8a; border: 1px solid rgba(200,150,67,0.45); }
+  .pill-jp { background: rgba(76,130,216,0.2); color: #9bc4ff; border: 1px solid rgba(76,130,216,0.45); }
+  .guide-card h2 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+  }
+  .guide-desc {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+  .mini-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .ms {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .ms-n { font-size: 22px; font-weight: 700; color: var(--gold); }
+  .ms-l { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .cta {
+    margin-top: auto;
+    padding-top: 8px;
+    font-weight: 700;
+    color: var(--gold);
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12.5px;
+    color: #7c8799;
+    border-top: 1px solid rgba(255,255,255,0.07);
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">2026 CURATED DINING ATLAS · PUBLIC EDITION</div>
+    <h1>台灣 &amp; 日本頂級餐廳全指南</h1>
+    <p class="lead">
+      精選 2026 台灣私藏愛店、米其林星級、名廚獨立新店與熱門 Bistro，以及全日本 46 都道府縣官方認證 Tabelog 4.00+（Gold／Silver／Bronze 全集）與米其林三星殿堂。支援手機瀏覽、關鍵字搜尋、搶位行事曆與訂位連結一鍵直達。
+    </p>
+
+    <section class="grid">
+      <a class="guide-card" href="./taiwan.html">
+        <div class="flag-row">
+          <span class="pill pill-tw">🇹🇼 TAIWAN · 2026</span>
+          <span style="font-size:13px;color:var(--muted)">台北・台中・台南・高雄・桃園・屏東</span>
+        </div>
+        <h2>台灣頂級餐廳・米其林・預約困難店</h2>
+        <p class="guide-desc">
+          完整收錄年度私藏愛店（含 🌟 特殊菜單標記）、《臺灣米其林指南 2026》全數三星／二星／北中南一星、名廚獨立重啟名店與知名 Bistro。
+        </p>
+        <div class="mini-stats">
+          <div class="ms"><div class="ms-n">121</div><div class="ms-l">精選台灣餐廳總數</div></div>
+          <div class="ms"><div class="ms-n">60</div><div class="ms-l">🏅 2026 米其林星級／綠星</div></div>
+          <div class="ms"><div class="ms-n">37</div><div class="ms-l">⭐ 年度私藏愛店</div></div>
+          <div class="ms"><div class="ms-n">89</div><div class="ms-l">🟢 inline 線上訂位</div></div>
+        </div>
+        <div class="cta"><span>開啟台灣餐廳指南</span><span>前往瀏覽 →</span></div>
+      </a>
+
+      <a class="guide-card" href="./japan.html">
+        <div class="flag-row">
+          <span class="pill pill-jp">🇯🇵 JAPAN · 2026</span>
+          <span style="font-size:13px;color:var(--muted)">涵蓋全日本 46 都道府縣</span>
+        </div>
+        <h2>日本頂級餐廳・米其林・Tabelog 4.0+</h2>
+        <p class="guide-desc">
+          收錄《The Tabelog Award 2026》全部 36 家 Gold＋Silver／Bronze 全國 4.00+ 名店、《米其林東京／京都大阪 2026》三星與日本美食日報力推名店。
+        </p>
+        <div class="mini-stats">
+          <div class="ms"><div class="ms-n">751</div><div class="ms-l">收錄日本餐廳總數</div></div>
+          <div class="ms"><div class="ms-n">742</div><div class="ms-l">⭐ Tabelog 4.00+ 全集</div></div>
+          <div class="ms"><div class="ms-n">36</div><div class="ms-l">🥇 2026 Tabelog Gold</div></div>
+          <div class="ms"><div class="ms-n">46</div><div class="ms-l">📍 涵蓋都道府縣數</div></div>
+        </div>
+        <div class="cta"><span>開啟日本餐廳指南</span><span>前往瀏覽 →</span></div>
+      </a>
+    </section>
+  </main>
+  <footer>Updated 2026-12-16 · 訂位規則與營業狀態請以各餐廳官方訂位頁最新公告為準</footer>
+</body>
+</html>

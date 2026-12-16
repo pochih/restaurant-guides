@@ -526,8 +526,8 @@
   .top-nav {
     background: #0d1117;
     border-bottom: 1px solid rgba(255,255,255,0.12);
-    padding: 10px 20px;
-    font-size: 13.5px;
+    padding: 8px 14px;
+    font-size: 13px;
   }
   .top-nav-inner {
     max-width: 1320px;
@@ -536,30 +536,41 @@
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
   }
   .top-nav-brand {
     color: #f0cf8b;
     font-weight: 700;
     text-decoration: none;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.02em;
+    font-size: 13.5px;
   }
   .top-nav-links {
     display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+    gap: 6px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
+  .top-nav-links::-webkit-scrollbar { display: none; }
   .top-nav-link {
     color: #d6dde8;
     text-decoration: none;
-    padding: 5px 12px;
+    padding: 6px 11px;
     border-radius: 999px;
-    border: 1px solid rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.16);
     font-weight: 600;
+    white-space: nowrap;
+    font-size: 12.5px;
     transition: all 0.15s;
   }
   .top-nav-link:hover { border-color: #e4c17a; color: #fff; }
   .top-nav-link.current { background: #b8893a; border-color: #b8893a; color: #fff; }
+  @media (max-width: 640px) {
+    .top-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; }
+    .top-nav-links { display: grid; grid-template-columns: auto 1fr 1fr; }
+    .top-nav-link { text-align: center; padding: 7px 8px; }
+  }
 
 </style>
 </head>
@@ -570,7 +581,7 @@
     <div class="top-nav-links">
       <a class="top-nav-link " href="./">🏠 總覽</a>
       <a class="top-nav-link current" href="./taiwan.html">🇹🇼 台灣指南 (121)</a>
-      <a class="top-nav-link " href="./japan.html">🇯🇵 日本指南 (751)</a>
+      <a class="top-nav-link " href="./japan.html">🇯🇵 日本指南 (875)</a>
     </div>
   </div>
 </nav>

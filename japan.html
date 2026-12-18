@@ -599,8 +599,8 @@
   .top-nav-link.current { background: #b8893a; border-color: #b8893a; color: #fff; }
   @media (max-width: 640px) {
     .top-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; }
-    .top-nav-links { display: grid; grid-template-columns: auto 1fr 1fr; }
-    .top-nav-link { text-align: center; padding: 7px 8px; }
+    .top-nav-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .top-nav-link { text-align: center; padding: 7px 4px; font-size: 11.5px; }
   }
 
 </style>
@@ -611,8 +611,9 @@
     <a class="top-nav-brand" href="./">🍽️ 2026 台灣 &amp; 日本頂級餐廳指南</a>
     <div class="top-nav-links">
       <a class="top-nav-link " href="./">🏠 總覽</a>
-      <a class="top-nav-link " href="./taiwan.html">🇹🇼 台灣指南 (123)</a>
-      <a class="top-nav-link current" href="./japan.html">🇯🇵 日本指南 (905)</a>
+      <a class="top-nav-link " href="./taiwan.html">🇹🇼 台灣 (123)</a>
+      <a class="top-nav-link current" href="./japan.html">🇯🇵 日本 (905)</a>
+      <a class="top-nav-link " href="./calendar.html">⏰ 搶位戰情室</a>
     </div>
   </div>
 </nav>

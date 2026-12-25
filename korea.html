@@ -146,25 +146,23 @@
   /* Tabs */
   .tabs {
     display: flex;
+    flex-wrap: wrap;
     gap: 8px;
-    overflow-x: auto;
-    padding-bottom: 6px;
     margin-bottom: 14px;
-    scrollbar-width: none;
   }
-  .tabs::-webkit-scrollbar { display: none; }
   .tab-btn {
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--ink);
-    padding: 9px 15px;
+    padding: 8px 14px;
     border-radius: 999px;
     font-size: 13.5px;
     font-weight: 700;
     cursor: pointer;
     font-family: inherit;
     white-space: nowrap;
-    min-height: 40px;
+    max-width: 100%;
+    min-height: 38px;
     transition: all 0.15s;
   }
   .tab-btn:hover { border-color: var(--gold); }
@@ -182,9 +180,13 @@
     flex-wrap: wrap;
     gap: 10px;
     align-items: center;
+    width: 100%;
+    max-width: 100%;
   }
   .search-input {
     flex: 1 1 240px;
+    min-width: 0;
+    max-width: 100%;
     padding: 9px 14px;
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -193,6 +195,9 @@
     min-height: 40px;
   }
   .filter-select {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 100%;
     padding: 8px 12px;
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -201,6 +206,7 @@
     background: var(--surface);
     color: var(--ink);
     min-height: 40px;
+    text-overflow: ellipsis;
   }
   .view-toggle { display: flex; gap: 6px; margin-left: auto; }
   .v-btn {
@@ -361,9 +367,17 @@
 
   @media (max-width: 680px) {
     .hero { padding: 24px 14px 20px; }
+    .container { padding: 16px 12px 56px; }
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
     .grid { grid-template-columns: 1fr; }
+    .tabs { gap: 6px; }
+    .tab-btn { padding: 7px 11px; font-size: 12.8px; min-height: 36px; white-space: normal; text-align: left; }
+    .toolbar { padding: 12px; gap: 8px; }
+    .search-input { flex: 1 1 100%; width: 100%; font-size: 14px; }
+    .filter-select { flex: 1 1 calc(50% - 4px); width: calc(50% - 4px); min-width: 0; max-width: 100%; font-size: 13px; padding: 8px 8px; }
+    #sortFilter { flex: 1 1 100%; width: 100%; }
     .view-toggle { margin-left: 0; width: 100%; }
+    .v-btn { flex: 1; }
     .actions { display: grid; grid-template-columns: 1fr 1fr; }
     .actions > :first-child { grid-column: 1 / -1; }
     .toast { left: 16px; right: 16px; text-align: center; }
@@ -502,7 +516,7 @@
       <option value="walkin">🏃 現場排隊</option>
     </select>
     <select id="sortFilter" class="filter-select">
-      <option value="rank">綜合權威排序（星級→藍絲帶→必比登）</option>
+      <option value="rank">綜合權威排序（星級→藍絲帶）</option>
       <option value="diff_desc">難搶程度（高→低）</option>
       <option value="new_first">2026 新進榜優先</option>
     </select>

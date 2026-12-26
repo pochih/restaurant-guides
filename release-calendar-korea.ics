@@ -20,19 +20,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:release-choi-dot-20270101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T090000
 DTEND;TZID=Asia/Taipei:20270101T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/2月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/2月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -46,19 +45,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T090000
 DTEND;TZID=Asia/Taipei:20270101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/2月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/2月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -72,19 +71,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T090000
 DTEND;TZID=Asia/Taipei:20270101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/2月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/2月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -98,19 +97,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T090000
 DTEND;TZID=Asia/Taipei:20270101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/2月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/2
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -124,19 +123,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T090000
 DTEND;TZID=Asia/Taipei:20270101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/2月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/2月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -150,21 +149,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T110000
 DTEND;TZID=Asia/Taipei:20270101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/2月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/2月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -178,19 +175,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T110000
 DTEND;TZID=Asia/Taipei:20270101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/2月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/2月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -204,19 +200,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T110000
 DTEND;TZID=Asia/Taipei:20270101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/2月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/2月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -230,20 +226,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270101T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T130000
 DTEND;TZID=Asia/Taipei:20270101T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/3月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -257,21 +253,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270101T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270101T210000
 DTEND;TZID=Asia/Taipei:20270101T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/2月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/2月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -285,21 +280,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270115T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270115T180000
 DTEND;TZID=Asia/Taipei:20270115T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/2月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/2月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -313,21 +306,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270115T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270115T210000
 DTEND;TZID=Asia/Taipei:20270115T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/2月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/2月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -341,19 +333,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T090000
 DTEND;TZID=Asia/Taipei:20270201T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/3月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -367,19 +358,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T090000
 DTEND;TZID=Asia/Taipei:20270201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/3月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -393,19 +384,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T090000
 DTEND;TZID=Asia/Taipei:20270201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/3月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/3月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -419,19 +410,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T090000
 DTEND;TZID=Asia/Taipei:20270201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/3月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/3
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -445,19 +436,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T090000
 DTEND;TZID=Asia/Taipei:20270201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/3月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -471,20 +462,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20270201T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T100000
 DTEND;TZID=Asia/Taipei:20270201T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2027/3–4月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2027/3–4月\n⏰ 開搶節
  奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%A0
- %95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable 
- 預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik\n\
+ n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 月
+  1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 11:0
+ 0 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -498,21 +489,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T110000
 DTEND;TZID=Asia/Taipei:20270201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/3月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/3月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -526,19 +515,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T110000
 DTEND;TZID=Asia/Taipei:20270201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/3月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -552,19 +540,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T110000
 DTEND;TZID=Asia/Taipei:20270201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/3月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/3月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -578,20 +566,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270201T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T130000
 DTEND;TZID=Asia/Taipei:20270201T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/4月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -605,21 +593,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270201T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270201T210000
 DTEND;TZID=Asia/Taipei:20270201T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/3月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/3月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -633,21 +620,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270215T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270215T180000
 DTEND;TZID=Asia/Taipei:20270215T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/3月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/3月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -661,21 +646,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270215T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270215T210000
 DTEND;TZID=Asia/Taipei:20270215T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/3月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/3月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -689,19 +673,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270301T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T090000
 DTEND;TZID=Asia/Taipei:20270301T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/4月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -715,19 +698,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270301T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T090000
 DTEND;TZID=Asia/Taipei:20270301T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/4月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -741,19 +724,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270301T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T090000
 DTEND;TZID=Asia/Taipei:20270301T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/4月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/4月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -767,19 +750,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270301T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T090000
 DTEND;TZID=Asia/Taipei:20270301T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/4月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/4
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -793,19 +776,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270301T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T090000
 DTEND;TZID=Asia/Taipei:20270301T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/4月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -819,21 +802,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270301T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T110000
 DTEND;TZID=Asia/Taipei:20270301T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/4月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/4月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -847,19 +828,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270301T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T110000
 DTEND;TZID=Asia/Taipei:20270301T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/4月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -873,19 +853,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270301T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T110000
 DTEND;TZID=Asia/Taipei:20270301T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/4月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/4月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -899,20 +879,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270301T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T130000
 DTEND;TZID=Asia/Taipei:20270301T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/5月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -926,21 +906,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270301T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270301T210000
 DTEND;TZID=Asia/Taipei:20270301T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/4月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/4月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -954,21 +933,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270315T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270315T180000
 DTEND;TZID=Asia/Taipei:20270315T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/4月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/4月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -982,21 +959,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270315T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270315T210000
 DTEND;TZID=Asia/Taipei:20270315T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/4月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/4月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1010,19 +986,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270401T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T090000
 DTEND;TZID=Asia/Taipei:20270401T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/5月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1036,19 +1011,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270401T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T090000
 DTEND;TZID=Asia/Taipei:20270401T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/5月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1062,19 +1037,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270401T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T090000
 DTEND;TZID=Asia/Taipei:20270401T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/5月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/5月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1088,19 +1063,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270401T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T090000
 DTEND;TZID=Asia/Taipei:20270401T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/5月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/5
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1114,19 +1089,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270401T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T090000
 DTEND;TZID=Asia/Taipei:20270401T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/5月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1140,20 +1115,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20270401T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T100000
 DTEND;TZID=Asia/Taipei:20270401T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2027/5–6月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2027/5–6月\n⏰ 開搶節
  奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%A0
- %95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable 
- 預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik\n\
+ n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 月
+  1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 11:0
+ 0 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1167,21 +1142,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270401T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T110000
 DTEND;TZID=Asia/Taipei:20270401T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/5月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/5月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1195,19 +1168,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270401T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T110000
 DTEND;TZID=Asia/Taipei:20270401T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/5月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1221,19 +1193,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270401T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T110000
 DTEND;TZID=Asia/Taipei:20270401T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/5月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/5月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1247,20 +1219,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270401T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T130000
 DTEND;TZID=Asia/Taipei:20270401T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/6月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1274,21 +1246,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270401T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270401T210000
 DTEND;TZID=Asia/Taipei:20270401T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/5月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/5月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1302,21 +1273,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270415T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270415T180000
 DTEND;TZID=Asia/Taipei:20270415T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/5月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/5月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1330,21 +1299,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270415T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270415T210000
 DTEND;TZID=Asia/Taipei:20270415T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/5月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/5月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1358,19 +1326,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270501T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T090000
 DTEND;TZID=Asia/Taipei:20270501T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/6月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1384,19 +1351,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270501T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T090000
 DTEND;TZID=Asia/Taipei:20270501T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/6月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1410,19 +1377,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270501T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T090000
 DTEND;TZID=Asia/Taipei:20270501T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/6月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/6月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1436,19 +1403,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270501T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T090000
 DTEND;TZID=Asia/Taipei:20270501T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/6月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/6
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1462,19 +1429,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270501T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T090000
 DTEND;TZID=Asia/Taipei:20270501T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/6月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1488,21 +1455,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270501T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T110000
 DTEND;TZID=Asia/Taipei:20270501T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/6月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/6月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1516,19 +1481,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270501T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T110000
 DTEND;TZID=Asia/Taipei:20270501T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/6月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1542,19 +1506,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270501T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T110000
 DTEND;TZID=Asia/Taipei:20270501T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/6月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/6月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1568,20 +1532,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270501T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T130000
 DTEND;TZID=Asia/Taipei:20270501T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/7月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1595,21 +1559,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270501T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270501T210000
 DTEND;TZID=Asia/Taipei:20270501T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/6月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/6月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1623,21 +1586,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270515T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270515T180000
 DTEND;TZID=Asia/Taipei:20270515T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/6月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/6月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1651,21 +1612,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270515T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270515T210000
 DTEND;TZID=Asia/Taipei:20270515T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/6月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/6月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1679,19 +1639,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270601T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T090000
 DTEND;TZID=Asia/Taipei:20270601T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/7月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1705,19 +1664,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270601T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T090000
 DTEND;TZID=Asia/Taipei:20270601T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/7月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1731,19 +1690,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270601T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T090000
 DTEND;TZID=Asia/Taipei:20270601T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/7月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/7月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1757,19 +1716,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270601T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T090000
 DTEND;TZID=Asia/Taipei:20270601T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/7月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/7
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1783,19 +1742,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270601T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T090000
 DTEND;TZID=Asia/Taipei:20270601T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/7月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1809,20 +1768,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20270601T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T100000
 DTEND;TZID=Asia/Taipei:20270601T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2027/7–8月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2027/7–8月\n⏰ 開搶節
  奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%A0
- %95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable 
- 預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik\n\
+ n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 月
+  1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 11:0
+ 0 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1836,21 +1795,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270601T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T110000
 DTEND;TZID=Asia/Taipei:20270601T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/7月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/7月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1864,19 +1821,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270601T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T110000
 DTEND;TZID=Asia/Taipei:20270601T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/7月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1890,19 +1846,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270601T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T110000
 DTEND;TZID=Asia/Taipei:20270601T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/7月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/7月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1916,20 +1872,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270601T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T130000
 DTEND;TZID=Asia/Taipei:20270601T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/8月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1943,21 +1899,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270601T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270601T210000
 DTEND;TZID=Asia/Taipei:20270601T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/7月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/7月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1971,21 +1926,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270615T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270615T180000
 DTEND;TZID=Asia/Taipei:20270615T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/7月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/7月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1999,21 +1952,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270615T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270615T210000
 DTEND;TZID=Asia/Taipei:20270615T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/7月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/7月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2027,19 +1979,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270701T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T090000
 DTEND;TZID=Asia/Taipei:20270701T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/8月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2053,19 +2004,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270701T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T090000
 DTEND;TZID=Asia/Taipei:20270701T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/8月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2079,19 +2030,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270701T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T090000
 DTEND;TZID=Asia/Taipei:20270701T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/8月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/8月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2105,19 +2056,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270701T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T090000
 DTEND;TZID=Asia/Taipei:20270701T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/8月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/8
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2131,19 +2082,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270701T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T090000
 DTEND;TZID=Asia/Taipei:20270701T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/8月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2157,21 +2108,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270701T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T110000
 DTEND;TZID=Asia/Taipei:20270701T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/8月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/8月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2185,19 +2134,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270701T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T110000
 DTEND;TZID=Asia/Taipei:20270701T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/8月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2211,19 +2159,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270701T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T110000
 DTEND;TZID=Asia/Taipei:20270701T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/8月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/8月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2237,20 +2185,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270701T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T130000
 DTEND;TZID=Asia/Taipei:20270701T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/9月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2264,21 +2212,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270701T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270701T210000
 DTEND;TZID=Asia/Taipei:20270701T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/8月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/8月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2292,21 +2239,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270715T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270715T180000
 DTEND;TZID=Asia/Taipei:20270715T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/8月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/8月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2320,21 +2265,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270715T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270715T210000
 DTEND;TZID=Asia/Taipei:20270715T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/8月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/8月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2348,19 +2292,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270801T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T090000
 DTEND;TZID=Asia/Taipei:20270801T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/9月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2374,19 +2317,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270801T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T090000
 DTEND;TZID=Asia/Taipei:20270801T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/9月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2400,19 +2343,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270801T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T090000
 DTEND;TZID=Asia/Taipei:20270801T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/9月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/9月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2426,19 +2369,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270801T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T090000
 DTEND;TZID=Asia/Taipei:20270801T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/9月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/9
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2452,19 +2395,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270801T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T090000
 DTEND;TZID=Asia/Taipei:20270801T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/9月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2478,20 +2421,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20270801T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T100000
 DTEND;TZID=Asia/Taipei:20270801T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2027/9–10月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2027/9–10月\n⏰ 開搶
  節奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,
- 000+\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC
- %A0%95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable
-  預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ 000+\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik
+ \n\n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 
+ 月 1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 1
+ 1:00 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2505,21 +2448,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270801T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T110000
 DTEND;TZID=Asia/Taipei:20270801T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/9月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/9月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2533,19 +2474,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270801T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T110000
 DTEND;TZID=Asia/Taipei:20270801T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/9月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2559,19 +2499,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270801T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T110000
 DTEND;TZID=Asia/Taipei:20270801T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/9月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/9月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2585,20 +2525,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270801T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T130000
 DTEND;TZID=Asia/Taipei:20270801T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/10月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏：每月1
  日 KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達
- 訂位頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%E
- C%8A%A4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約
- （例：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到
- 保留 15 分鐘，週日一公休。
+ 訂位頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位
+ 與取消規定：僅透過 CatchTable Global 預約（例：10/1 開放 1
+ 2 月、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週
+ 日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2612,21 +2552,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270801T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270801T210000
 DTEND;TZID=Asia/Taipei:20270801T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/9月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/9月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2640,21 +2579,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270815T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270815T180000
 DTEND;TZID=Asia/Taipei:20270815T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/9月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/9月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2668,21 +2605,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270815T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270815T210000
 DTEND;TZID=Asia/Taipei:20270815T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/9月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/9月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2696,19 +2632,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20270901T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T090000
 DTEND;TZID=Asia/Taipei:20270901T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/10月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏：每月1
  日 KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8
- B%B7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官
- 網線上預約。
+ 位頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與
+ 取消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2722,19 +2657,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20270901T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T090000
 DTEND;TZID=Asia/Taipei:20270901T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/10月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2748,19 +2683,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20270901T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T090000
 DTEND;TZID=Asia/Taipei:20270901T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/10月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/10月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2774,19 +2709,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20270901T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T090000
 DTEND;TZID=Asia/Taipei:20270901T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/10月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/10
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2800,19 +2735,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20270901T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T090000
 DTEND;TZID=Asia/Taipei:20270901T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/10月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2826,21 +2761,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20270901T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T110000
 DTEND;TZID=Asia/Taipei:20270901T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/10月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/10月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本
  事件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,0
- 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/se
- arch?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂
- 位與取消規定：透過 CatchTable Global 線上預約，須綁定信
- 用卡支付訂金。
+ 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh
+ -TW/shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable G
+ lobal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2854,19 +2787,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20270901T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T110000
 DTEND;TZID=Asia/Taipei:20270901T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/10月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏：每月1
  日 KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://w
- ww.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂
- 位與取消規定：全吧台預約制，透過 CatchTable Global 訂位
- ，一位難求。
+ ww.catchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧
+ 台預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2880,19 +2812,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20270901T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T110000
 DTEND;TZID=Asia/Taipei:20270901T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/10月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/10月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2906,20 +2838,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20270901T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T130000
 DTEND;TZID=Asia/Taipei:20270901T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/11月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏：每月1
  日 KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達
- 訂位頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%E
- C%8A%A4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約
- （例：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到
- 保留 15 分鐘，週日一公休。
+ 訂位頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位
+ 與取消規定：僅透過 CatchTable Global 預約（例：10/1 開放 1
+ 2 月、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週
+ 日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2933,21 +2865,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270901T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270901T210000
 DTEND;TZID=Asia/Taipei:20270901T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/10月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/10月 1–15日\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2961,21 +2892,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20270915T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270915T180000
 DTEND;TZID=Asia/Taipei:20270915T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/10月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/10月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -2989,21 +2918,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20270915T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20270915T210000
 DTEND;TZID=Asia/Taipei:20270915T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/10月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/10月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3017,19 +2945,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20271001T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T090000
 DTEND;TZID=Asia/Taipei:20271001T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/11月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏：每月1
  日 KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8
- B%B7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官
- 網線上預約。
+ 位頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與
+ 取消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3043,19 +2970,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20271001T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T090000
 DTEND;TZID=Asia/Taipei:20271001T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/11月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3069,19 +2996,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20271001T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T090000
 DTEND;TZID=Asia/Taipei:20271001T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/11月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/11月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3095,19 +3022,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20271001T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T090000
 DTEND;TZID=Asia/Taipei:20271001T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/11月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/11
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3121,19 +3048,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20271001T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T090000
 DTEND;TZID=Asia/Taipei:20271001T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/11月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3147,20 +3074,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20271001T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T100000
 DTEND;TZID=Asia/Taipei:20271001T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2027/11–12月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2027/11–12月\n⏰ 開搶
  節奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,
- 000+\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC
- %A0%95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable
-  預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ 000+\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik
+ \n\n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 
+ 月 1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 1
+ 1:00 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3174,21 +3101,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20271001T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T110000
 DTEND;TZID=Asia/Taipei:20271001T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/11月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/11月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本
  事件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,0
- 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/se
- arch?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂
- 位與取消規定：透過 CatchTable Global 線上預約，須綁定信
- 用卡支付訂金。
+ 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh
+ -TW/shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable G
+ lobal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3202,19 +3127,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20271001T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T110000
 DTEND;TZID=Asia/Taipei:20271001T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/11月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏：每月1
  日 KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://w
- ww.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂
- 位與取消規定：全吧台預約制，透過 CatchTable Global 訂位
- ，一位難求。
+ ww.catchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧
+ 台預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3228,19 +3152,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20271001T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T110000
 DTEND;TZID=Asia/Taipei:20271001T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/11月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/11月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3254,20 +3178,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20271001T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T130000
 DTEND;TZID=Asia/Taipei:20271001T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2027/12月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏：每月1
  日 KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達
- 訂位頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%E
- C%8A%A4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約
- （例：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到
- 保留 15 分鐘，週日一公休。
+ 訂位頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位
+ 與取消規定：僅透過 CatchTable Global 預約（例：10/1 開放 1
+ 2 月、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週
+ 日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3281,21 +3205,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271001T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271001T210000
 DTEND;TZID=Asia/Taipei:20271001T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/11月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/11月 1–15日\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3309,21 +3232,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20271015T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271015T180000
 DTEND;TZID=Asia/Taipei:20271015T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/11月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/11月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3337,21 +3258,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271015T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271015T210000
 DTEND;TZID=Asia/Taipei:20271015T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/11月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/11月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3365,19 +3285,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20271101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T090000
 DTEND;TZID=Asia/Taipei:20271101T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2027/12月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏：每月1
  日 KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8
- B%B7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官
- 網線上預約。
+ 位頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與
+ 取消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3391,19 +3310,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20271101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T090000
 DTEND;TZID=Asia/Taipei:20271101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2027/12月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3417,19 +3336,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20271101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T090000
 DTEND;TZID=Asia/Taipei:20271101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2027/12月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2027/12月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3443,19 +3362,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20271101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T090000
 DTEND;TZID=Asia/Taipei:20271101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2027/12月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2027/12
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3469,19 +3388,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20271101T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T090000
 DTEND;TZID=Asia/Taipei:20271101T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2027/12月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏：每月1日 K
  ST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3495,21 +3414,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20271101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T110000
 DTEND;TZID=Asia/Taipei:20271101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2027/12月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  7/12月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本
  事件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,0
- 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/se
- arch?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂
- 位與取消規定：透過 CatchTable Global 線上預約，須綁定信
- 用卡支付訂金。
+ 00 / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh
+ -TW/shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable G
+ lobal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3523,19 +3440,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20271101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T110000
 DTEND;TZID=Asia/Taipei:20271101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2027/12月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏：每月1
  日 KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8
  ）\n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://w
- ww.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂
- 位與取消規定：全吧台預約制，透過 CatchTable Global 訂位
- ，一位難求。
+ ww.catchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧
+ 台預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3549,19 +3465,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20271101T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T110000
 DTEND;TZID=Asia/Taipei:20271101T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2027/12月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2027/12月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3575,20 +3491,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20271101T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T130000
 DTEND;TZID=Asia/Taipei:20271101T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2028/1月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3602,21 +3518,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271101T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271101T210000
 DTEND;TZID=Asia/Taipei:20271101T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/12月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/12月 1–15日\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3630,21 +3545,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20271115T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271115T180000
 DTEND;TZID=Asia/Taipei:20271115T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2027/12月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2027/12月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3658,21 +3571,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271115T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271115T210000
 DTEND;TZID=Asia/Taipei:20271115T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2027/12月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2027/12月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3686,19 +3598,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-choi-dot-20271201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T090000
 DTEND;TZID=Asia/Taipei:20271201T091500
 SUMMARY:⏰ 🇰🇷 開搶：CHOI.（搶 2028/1月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B7
+URL:https://www.catchtable.net/zh-TW/shop/choidot
 DESCRIPTION:🍽️ 餐廳：CHOI.（쵸이닷）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏：每月1日
   KST 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩118\,000 / 晚 ₩218\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%B5%B8%EC%9D%B4%EB%8B%B
- 7\n\n📌 訂位與取消規定：透過 CatchTable Global 或飯店官網
- 線上預約。
+ 頁：https://www.catchtable.net/zh-TW/shop/choidot\n\n📌 訂位與取
+ 消規定：透過 CatchTable Global 或飯店官網線上預約。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3712,19 +3623,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-evett-20271201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T090000
 DTEND;TZID=Asia/Taipei:20271201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Evett（搶 2028/1月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97
+URL:https://www.catchtable.net/zh-TW/shop/evett
 DESCRIPTION:🍽️ 餐廳：Evett（에빗）（首爾・江南區・新
  沙洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩190\,000 / 晚 ₩290\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EC%97%90%EB%B9%97\n\n📌
-  訂位與取消規定：CatchTable Global 預約，主廚擅長發掘韓
- 國冷門在地食材。
+ 頁：https://www.catchtable.net/zh-TW/shop/evett\n\n📌 訂位與取消
+ 規定：CatchTable Global 預約，主廚擅長發掘韓國冷門在地
+ 食材。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3738,19 +3649,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-kwonsooksoo-20271201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T090000
 DTEND;TZID=Asia/Taipei:20271201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Kwonsooksoo（搶 2028/1月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EA%B6%8C%EC%88%99%EC%88%98
+URL:https://www.catchtable.net/zh-TW/shop/kwonsooksoo
 DESCRIPTION:🍽️ 餐廳：Kwonsooksoo（권숙수／權熟手）（首
  爾・江南區・清潭洞）\n🎯 本次開放：2028/1月\n⏰ 開搶
  節奏：每月1日 KST 10:00（台灣 09:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩180\,000+ / 晚 ₩290\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EA%B6
- %8C%EC%88%99%EC%88%98\n\n📌 訂位與取消規定：CatchTable Global 
- 線上預約，須刷卡付訂金，週日一公休。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/kwonsookso
+ o\n\n📌 訂位與取消規定：CatchTable Global 線上預約，須刷
+ 卡付訂金，週日一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3764,19 +3675,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-onjium-20271201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T090000
 DTEND;TZID=Asia/Taipei:20271201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Onjium（搶 2028/1月）
 LOCATION:首爾 鐘路區・通義洞（景福宮西村）
-URL:https://www.catchtable.net/search?keyword=%EC%98%A8%EC%A7%80%EC%9D%8C
+URL:https://www.catchtable.net/zh-TW/shop/onjiumrestaurant
 DESCRIPTION:🍽️ 餐廳：Onjium（온지음／溫知音）（首爾・
  鐘路區・通義洞（景福宮西村））\n🎯 本次開放：2028/1
  月\n⏰ 開搶節奏：每月1日 KST 10:00（台灣 09:00）（本事件
  已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩165\,000 / 
- 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/search?
- keyword=%EC%98%A8%EC%A7%80%EC%9D%8C\n\n📌 訂位與取消規定：透過
-  CatchTable Global 線上預約，須綁定信用卡支付訂金。
+ 晚 ₩260\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/s
+ hop/onjiumrestaurant\n\n📌 訂位與取消規定：透過 CatchTable Glo
+ bal 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3790,19 +3701,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-trid-seoul-20271201T0900@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T090000
 DTEND;TZID=Asia/Taipei:20271201T091500
 SUMMARY:⏰ 🇰🇷 開搶：Trid（搶 2028/1月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9C
+URL:https://www.catchtable.net/zh-TW/shop/trid
 DESCRIPTION:🍽️ 餐廳：Trid（트리드）（首爾・江南區・清
  潭洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏：每月1日 KS
  T 10:00（台灣 09:00）（本事件已換算為台灣時間 UTC+8）\n
  💰 參考價位：午 ₩120\,000 / 晚 ₩200\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%ED%8A%B8%EB%A6%AC%EB%93%9
- C\n\n📌 訂位與取消規定：前 Mosu 副主廚、Benu 出身，Catch
- Table 每月 1 日 KST 10:00 開搶。
+ 頁：https://www.catchtable.net/zh-TW/shop/trid\n\n📌 訂位與取消
+ 規定：前 Mosu 副主廚、Benu 出身，CatchTable 每月 1 日 KST 10
+ :00 開搶。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3816,20 +3727,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-jungsik-seoul-20271201T1000@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T100000
 DTEND;TZID=Asia/Taipei:20271201T101500
 SUMMARY:⏰ 🇰🇷 開搶：Jungsik（搶 2028/1–2月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EC%A0%95%EC%8B%9D%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/jungsik
 DESCRIPTION:🍽️ 餐廳：Jungsik（정식당／正食堂）（首爾・
  江南區・清潭洞）\n🎯 本次開放：2028/1–2月\n⏰ 開搶節
  奏：偶數月1日 KST 11:00（台灣 10:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：午 ₩230\,000+ / 晚 ₩320\,000
- +\n🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%A0
- %95%EC%8B%9D%EB%8B%B9\n\n📌 訂位與取消規定：透過 CatchTable 
- 預約：2/4/6/8/10/12 月 1 日 KST 11:00 開放未來兩個月（另有
- 部分日期每日 KST 11:00 滾動釋出）。
+ +\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/jungsik\n\
+ n📌 訂位與取消規定：透過 CatchTable 預約：2/4/6/8/10/12 月
+  1 日 KST 11:00 開放未來兩個月（另有部分日期每日 KST 11:0
+ 0 滾動釋出）。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3843,21 +3754,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-eatanic-garden-20271201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T110000
 DTEND;TZID=Asia/Taipei:20271201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Eatanic Garden（搶 2028/1月）
 LOCATION:首爾 江南區・驛三洞（朝鮮宮殿 36F）
-URL:https://www.catchtable.net/search?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%2
- 0%EA%B0%80%EB%93%A0
+URL:https://www.catchtable.net/zh-TW/shop/eatanicgarden
 DESCRIPTION:🍽️ 餐廳：Eatanic Garden（이타닉 가든）（首爾
  ・江南區・驛三洞（朝鮮宮殿 36F））\n🎯 本次開放：202
  8/1月\n⏰ 開搶節奏：每月1日 KST 12:00（台灣 11:00）（本事
  件已換算為台灣時間 UTC+8）\n💰 參考價位：午 ₩210\,000 
- / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/searc
- h?keyword=%EC%9D%B4%ED%83%80%EB%8B%89%20%EA%B0%80%EB%93%A0\n\n📌 訂位
- 與取消規定：透過 CatchTable Global 線上預約，須綁定信用
- 卡支付訂金。
+ / 晚 ₩340\,000\n🔗 直達訂位頁：https://www.catchtable.net/zh-TW
+ /shop/eatanicgarden\n\n📌 訂位與取消規定：透過 CatchTable Glob
+ al 線上預約，須綁定信用卡支付訂金。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3871,19 +3780,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mitou-20271201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T110000
 DTEND;TZID=Asia/Taipei:20271201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Mitou（搶 2028/1月）
 LOCATION:首爾 江南區・新沙洞
-URL:https://www.catchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0
+URL:https://www.catchtable.net/zh-TW/shop/mitou
 DESCRIPTION:🍽️ 餐廳：Mitou（미토우）（首爾・江南區・
  新沙洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏：每月1日
   KST 12:00（台灣 11:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：晚 ₩300\,000\n🔗 直達訂位頁：https://www.c
- atchtable.net/search?keyword=%EB%AF%B8%ED%86%A0%EC%9A%B0\n\n📌 訂位與
- 取消規定：全吧台預約制，透過 CatchTable Global 訂位，一
- 位難求。
+ atchtable.net/zh-TW/shop/mitou\n\n📌 訂位與取消規定：全吧台
+ 預約制，透過 CatchTable Global 訂位，一位難求。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3897,19 +3805,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-sosuheon-20271201T1100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T110000
 DTEND;TZID=Asia/Taipei:20271201T111500
 SUMMARY:⏰ 🇰🇷 開搶：Sosuheon（搶 2028/1月）
 LOCATION:首爾 中區・獎忠洞
-URL:https://www.catchtable.net/search?keyword=%EC%86%8C%EC%88%98%ED%97%8C
+URL:https://www.catchtable.net/zh-TW/shop/sosuheon
 DESCRIPTION:🍽️ 餐廳：Sosuheon（소수헌／素壽軒）（首爾
  ・中區・獎忠洞）\n🎯 本次開放：2028/1月\n⏰ 開搶節奏
  ：每月1日 KST 12:00（台灣 11:00）（本事件已換算為台灣時
  間 UTC+8）\n💰 參考價位：午 ₩250\,000 / 晚 ₩380\,000\n🔗 
- 直達訂位頁：https://www.catchtable.net/search?keyword=%EC%86%8C%EC%8
- 8%98%ED%97%8C\n\n📌 訂位與取消規定：席數極少，僅 8 席韓
- 屋吧台，CatchTable 開搶即秒殺。
+ 直達訂位頁：https://www.catchtable.net/zh-TW/shop/sosuheon\n\n📌 
+ 訂位與取消規定：席數極少，僅 8 席韓屋吧台，CatchTable 
+ 開搶即秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3923,20 +3831,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-mingles-20271201T1300@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T130000
 DTEND;TZID=Asia/Taipei:20271201T131500
 SUMMARY:⏰ 🇰🇷 開搶：Mingles（搶 2028/2月）
 LOCATION:首爾 江南區・清潭洞
-URL:https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A4
+URL:https://www.catchtable.net/zh-TW/shop/mingles
 DESCRIPTION:🍽️ 餐廳：Mingles（밍글스）（首爾・江南區・
  清潭洞）\n🎯 本次開放：2028/2月\n⏰ 開搶節奏：每月1日
   KST 14:00（台灣 13:00）（本事件已換算為台灣時間 UTC+8）\
  n💰 參考價位：午 ₩280\,000 / 晚 ₩350\,000+\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B0%8D%EA%B8%80%EC%8A%A
- 4\n\n📌 訂位與取消規定：僅透過 CatchTable Global 預約（例
- ：10/1 開放 12 月、11/1 開放 1 月）。須付訂金，遲到保留
-  15 分鐘，週日一公休。
+ 頁：https://www.catchtable.net/zh-TW/shop/mingles\n\n📌 訂位與取
+ 消規定：僅透過 CatchTable Global 預約（例：10/1 開放 12 月
+ 、11/1 開放 1 月）。須付訂金，遲到保留 15 分鐘，週日
+ 一公休。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3950,21 +3858,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271201T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271201T210000
 DTEND;TZID=Asia/Taipei:20271201T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2028/1月 1–15日）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2028/1月 1–15日\n⏰ 開搶節奏：
  每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為台
  灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂位
- 頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%8
- 4%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍權
- 聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 每
- 月約開放兩次、KST 22:00 秒殺。
+ 頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與取
+ 消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo 
+ 後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:00
+  秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -3978,21 +3885,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-yunjudang-20271215T1800@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271215T180000
 DTEND;TZID=Asia/Taipei:20271215T181500
 SUMMARY:⏰ 🇰🇷 開搶：Yunjudang（搶 2028/1月）
 LOCATION:首爾 龍山區・解放村
-URL:https://www.catchtable.net/search?keyword=%ED%95%B4%EB%B0%A9%EC%B4%8C%2
- 0%EC%9C%A4%EC%A3%BC%EB%8B%B9
+URL:https://www.catchtable.net/zh-TW/shop/yunjudang_
 DESCRIPTION:🍽️ 餐廳：Yunjudang（해방촌 윤주당／尹酒堂）
  （首爾・龍山區・解放村）\n🎯 本次開放：2028/1月\n⏰ 
  開搶節奏：每月15日 KST 19:00（台灣 18:00）（本事件已換
  算為台灣時間 UTC+8）\n💰 參考價位：₩40\,000–70\,000\n
- 🔗 直達訂位頁：https://www.catchtable.net/search?keyword=%ED%95%B4
- %EB%B0%A9%EC%B4%8C%20%EC%9C%A4%EC%A3%BC%EB%8B%B9\n\n📌 訂位與取消
- 規定：僅透過 CatchTable 預約，每月 15 日 KST 19:00（台灣 18
- :00）準時開搶，秒殺級難度！
+ 🔗 直達訂位頁：https://www.catchtable.net/zh-TW/shop/yunjudang_\n\
+ n📌 訂位與取消規定：僅透過 CatchTable 預約，每月 15 日 
+ KST 19:00（台灣 18:00）準時開搶，秒殺級難度！
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -4006,21 +3911,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:release-vesuvio-seoul-20271215T2100@restaurant-guides
-DTSTAMP:20261226T072622Z
+DTSTAMP:20261226T073149Z
 DTSTART;TZID=Asia/Taipei:20271215T210000
 DTEND;TZID=Asia/Taipei:20271215T211500
 SUMMARY:⏰ 🇰🇷 開搶：Vesuvio（搶 2028/1月 16–月底）
 LOCATION:首爾 中區・新堂洞
-URL:https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B9%84%E
- C%98%A4
+URL:https://www.catchtable.net/zh-TW/shop/vesuvio
 DESCRIPTION:🍽️ 餐廳：Vesuvio（베수비오）（首爾・中區・
  新堂洞）\n🎯 本次開放：2028/1月 16–月底\n⏰ 開搶節奏
  ：每月1日 & 15日 KST 22:00（台灣 21:00）（本事件已換算為
  台灣時間 UTC+8）\n💰 參考價位：晚 ₩240\,000\n🔗 直達訂
- 位頁：https://www.catchtable.net/search?keyword=%EB%B2%A0%EC%88%98%EB%B
- 9%84%EC%98%A4\n\n📌 訂位與取消規定：《黑白大廚》S1 冠軍
- 權聖晙 2026 關閉 Via Toledo 後於新堂洞全新開幕！CatchTable 
- 每月約開放兩次、KST 22:00 秒殺。
+ 位頁：https://www.catchtable.net/zh-TW/shop/vesuvio\n\n📌 訂位與
+ 取消規定：《黑白大廚》S1 冠軍權聖晙 2026 關閉 Via Toledo
+  後於新堂洞全新開幕！CatchTable 每月約開放兩次、KST 22:0
+ 0 秒殺。
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
